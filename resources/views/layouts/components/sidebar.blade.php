@@ -45,7 +45,7 @@
                             {{ auth()->user()->name . ' ' . auth()->user()->lastname }}
                         </h5>
                         <h6 class="text-muted mb-0">
-                            {{ Auth::user()->roles[0]->display_name }}
+                            {{ isset(Auth::user()->roles[0]->display_name)?Auth::user()->roles[0]->display_name :''  }}
                         </h6>
                     </div>
                 </div>
